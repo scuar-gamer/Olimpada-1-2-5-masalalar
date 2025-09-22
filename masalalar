@@ -1,0 +1,56 @@
+#1-masala
+'''def t(n, m):
+    if m <= n:
+        return 1
+    ans = 0
+    a = m
+    for i in range(n, 0, -1):
+        if a == 0:
+            break
+        b = a // i
+        ans += b
+        a -= b * i
+    
+    return ans
+n, m = map(int, input().split())
+print(t(n,m))'''
+
+
+#2-masala
+
+'''def t(n):
+    ans = 0  
+    
+    while n > 0:
+        a = [int(b) for b in str(n)]
+        m = max(a) 
+        n = n - m 
+        ans += 1  
+        
+    return ans
+print(t(int(input())))'''
+
+
+#5-masala
+
+
+'''def t(n):
+    m = float('inf')
+    ans = None
+    for b in range(n // 7 + 1):
+        k = n - 7 * b
+        if k < 0:
+            break
+        if k % 4 == 0:
+            a = k // 4
+            h = a + b
+            if h < m:
+                m = h
+                ans = '4' * a + '7' * b
+    
+    if ans is None:
+        return -1
+    else:
+        return ans
+n = int(input())
+print(t(n))'''
